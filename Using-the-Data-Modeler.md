@@ -3,7 +3,7 @@ In the modeler elements correspond to your model as follows:
 * Entity == Struct || Enum
 * Entity.Attribute == property || if Enum == case
 * One-One Relationship == composition
-* One-Many Relationship == [composition] (array)
+* One-Many Relationship == \[composition\] (array)
 * Enum Relationship == Enum Type property
 
 **Note:** You enter the keys and values below into the user-info section of the data modeler inspector window when you want to use the options.
