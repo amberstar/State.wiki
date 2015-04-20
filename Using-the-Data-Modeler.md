@@ -2,9 +2,9 @@
 In the modeler elements correspond to your model as follows:
 * Entity == Struct || Enum
 * Entity.Attribute == property || if Enum == case
-* Relationship == composition
-
-A one-to-many relationship results in collection of elements being composed  A one-to-one relationship is a direct composition. A relationship to an enum corresponds to a property represented by the enum type with it's value being one of the enum cases.
+* One-One Relationship == composition
+* One-Many Relationship == [composition] (array)
+* Enum Relationship == Enum Type property
 
 **Note:** You enter the keys and values below into the user-info section of the data modeler inspector window when you want to use the options.
 
