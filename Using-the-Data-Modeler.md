@@ -1,5 +1,5 @@
 
-**Note:** You enter these keys and values into the user-info section of the data modeler inspector window when you want to use the options.
+**Note:** You enter the keys and values below into the user-info section of the data modeler inspector window when you want to use the options.
 
 
 #####Terminology:
