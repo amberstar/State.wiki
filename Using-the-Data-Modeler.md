@@ -10,6 +10,7 @@ In the modeler elements correspond to your model as follows:
 
 ### Entity Key-Value Reference
 **Note:** You enter the keys and values below into the user-info section of the data modeler inspector window when you want to use the options.
+
 | Key                              | Description                | Values            |
 | -------------------------------- | -------------------------- | :----------------:|
 | `Spot.Enum` | Specify entity is an enum. All attributes are considered cases of the enum. Specify raw value type with `STModel.Type` . *required for enums. | `YES`, `NO` |
