@@ -13,7 +13,7 @@ In the modeler elements correspond to your model as follows:
 
 | Key                              | Description                | Values            |
 | -------------------------------- | -------------------------- | :----------------:|
-| `Spot.Enum` | Specify entity is an enum. All attributes are considered cases of the enum. Specify raw value type with `STModel.Type` . *required for enums. | `YES`, `NO` |
+| `Spot.Enum` | Specify entity is an enum. All attributes are considered cases of the enum. Specify raw value type with `Spot.Type` . *required for enums. | `YES`, `NO` |
 | `Spot.Type`       | Raw value type for  enum. *required for enums.| The exact name of the type to use as the raw value type for the enum entity.  |
 
 ### Attribute Key-Value Reference
