@@ -1,5 +1,5 @@
 #####Terminology:
-In the modeler an elements correspond to your model as follows:
+In the modeler elements correspond to your model as follows:
 * Entity == Struct || Enum
 * Entity.Attribute == property || if Enum == case
 * Relationship == composition
