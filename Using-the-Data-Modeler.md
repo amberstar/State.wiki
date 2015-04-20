@@ -18,6 +18,7 @@ In the modeler elements correspond to your model as follows:
 
 ### Attribute Key-Value Reference
 **Note:** You enter the keys and values below into the user-info section of the data modeler inspector window when you want to use the options.
+
 | Key                              | Description                | Values            |
 | -------------------------------- | -------------------------- | :----------------:|
 | `Spot.Immutable`    | Specify an attribute is immutable (code will use `let` instead of `var` for the property) | `YES`, `NO` |
