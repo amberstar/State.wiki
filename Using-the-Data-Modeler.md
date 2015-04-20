@@ -6,15 +6,17 @@ In the modeler elements correspond to your model as follows:
 * One-Many Relationship == \[composition\] (array)
 * Enum Relationship == Enum Type property
 
-**Note:** You enter the keys and values below into the user-info section of the data modeler inspector window when you want to use the options.
+
 
 ### Entity Key-Value Reference
+**Note:** You enter the keys and values below into the user-info section of the data modeler inspector window when you want to use the options.
 | Key                              | Description                | Values            |
 | -------------------------------- | -------------------------- | :----------------:|
 | `Spot.Enum` | Specify entity is an enum. All attributes are considered cases of the enum. Specify raw value type with `STModel.Type` . *required for enums. | `YES`, `NO` |
 | `Spot.Type`       | Raw value type for  enum. *required for enums.| The exact name of the type to use as the raw value type for the enum entity.  |
 
 ### Attribute Key-Value Reference
+**Note:** You enter the keys and values below into the user-info section of the data modeler inspector window when you want to use the options.
 | Key                              | Description                | Values            |
 | -------------------------------- | -------------------------- | :----------------:|
 | `Spot.Immutable`    | Specify an attribute is immutable (code will use `let` instead of `var` for the property) | `YES`, `NO` |
