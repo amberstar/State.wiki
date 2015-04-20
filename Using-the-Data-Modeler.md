@@ -1,6 +1,10 @@
 #####Terminology:
-In the modeler an Entity will correspond to a struct or an enum in your model code. Attributes of entities will correspond to properties of structs, or cases for enums.
-Relationships represent composition. A one-to-many relationship results in collection of elements being composed in the "one" side of the relationship. A one-to-one relationship is a simple composition. A relashionship to an enum corosponds to a property represented by the enum type with it's value being one of the enum cases.
+In the modeler an elements correspond to your model as follows:
+* Entity == Struct || Enum
+* Entity.Attribute == property || if Enum == case
+* Relationship == composition
+
+A one-to-many relationship results in collection of elements being composed  A one-to-one relationship is a direct composition. A relationship to an enum corresponds to a property represented by the enum type with it's value being one of the enum cases.
 
 **Note:** You enter the keys and values below into the user-info section of the data modeler inspector window when you want to use the options.
 
