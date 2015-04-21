@@ -40,6 +40,9 @@ Select the optional check box for an attribute in the data modeler inspector win
 ### Protocols:
 Protocols are not generated, but you can model an Abstract Entity type that represents a protocol, and set it as the parent of any Entity you wish. This will declare the Abstract entity name as a protocol in the struct declaration.
 
+### Versioning:
+You can add a versionHashModifier to each entity in your model design. This value along with the versionHash are imported in to the code generated and used in the migration scheme of spot.
+
 ### Data Modeler Notes:
 
 - You must enter a class name for entities or no code will be generated 
