@@ -31,7 +31,7 @@ One to One, and One to Many single direction relationships are supported. One-to
 ### Enums
 Raw value enums can be modeled in the modeler using the options noted in the key-value reference. Associated types are not supported, or must be implemented the old way, like an animal. (note you can however implement the Decodable, and Encodable protocols to support serialization yourself. While the API is a little verbose, it's still fairly straightforward.
 
-### Transformables:(experimental)
+### Transformables:
 Set an attribute type as transformable in the data modeler, and enter a value transformer name. The value transformer name entered must be of a type that implements the [ValueTransform] (https://github.com/amberstar/Spot/blob/master/Spot/Transforms/ValueTransform.swift) protocol. Your model will automatically use the transform type to transform the attribute when encoding and decoding the element.
 
 ### Optionals:
@@ -42,11 +42,8 @@ Protocols are not generated, but you can model an Abstract Entity type that repr
 
 ### Data Modeler Notes:
 
-- You must always enter a class name for entities or no code will be generated for that entity. (you will forget to do this, and things wont build. I warned you)
-- Int16, Int32 or Int64 are all currently implemented as Int.
-- If you enter a custom type using `Spot.Type` key, remember to select "undefined" as the type in the attribute option type.
-- Do not link the .xcdatamodel file to your target, that's just asking for trouble. Leave the model file in your project, but just uncheck it so it doesn't link to any of your targets.
-- When adding or renaming entities in your model, remember that you may need to copy the new generated files in to your project. (re-naming entities generates new files).
+- You must enter a class name for entities or no code will be generated 
+- Int16, Int32 or Int64 are all implemented as Int.
+- If you enter a custom type using `Spot.Type` key, it will override the type in the attribute type option list.
+- No need to link the .xcdatamodel file to your target.
 - Recursive type references are not supported  with swift structs without boxing, therefore be sure not to generate circular dependancies in the modeler.
-- tip: You can implement your model container in the modeler. For example: Let say you want to create a model item called to-do. You can create a container item called `To-dos, with a one to many relationship. You can have more than one, one-to-many relationships, so you can have completed to-dos as a second relationship to the same container. By modeling your container, it gives you the ability to store and load the entire collection as one group. It also creates an ideal container object to implement your model substrate.
-- tip: You do not have to have one entire model tree. You can implement sub-trees, or individual model entities as needed. Heck, you can even have more then one model design file if need be.
