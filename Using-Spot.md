@@ -1,4 +1,3 @@
-##Usage:
 ### Design your model layer in Xcode's data model tool:
  <img src="https://cloud.githubusercontent.com/assets/84623/7208746/e8ff0658-e510-11e4-9327-1fad64ab9a93.png">
 
