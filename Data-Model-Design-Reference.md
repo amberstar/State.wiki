@@ -1,10 +1,3 @@
-#####Terminology:
-In the modeler elements correspond to your model as follows:
-* Entity == Struct || Enum
-* Entity.Attribute == property || if Enum == case
-* One-One Relationship == composition
-* One-Many Relationship == \[composition\] (array)
-* Enum Relationship == Enum Type property
 
 
 
