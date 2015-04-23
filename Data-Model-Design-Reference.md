@@ -30,6 +30,8 @@ Set an attribute type as transformable in the data modeler, and enter a value tr
 ### Optionals:
 Select the optional check box for an attribute in the data modeler inspector window and the attribute will be implemented as an optional.
 
+### Default Values:
+You can specify a default value in the inspector window, or use `Spot.Value` in the user-info section to give a property a default value.This is only supported for non-optional types. See rdar//:20674653
 ### Protocols:
 Protocols are not generated, but you can model an Abstract Entity type that represents a protocol, and set it as the parent of any Entity you wish. This will declare the Abstract entity name as a protocol in the struct declaration.
 
