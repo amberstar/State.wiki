@@ -16,7 +16,7 @@
 | -------------------------------- | -------------------------- | :----------------:|
 | `Spot.Immutable`    | Specify an attribute is immutable (code will use `let` instead of `var` for the property) | `YES`, `NO` |
 | `Spot.Type`       | The type of the attribute. Useful for directly specifying the type of the attribute. For example, `[String : Int]` would specify to use a Dictionary of String, Ints for this property. (select "undefined" in the inspector window when using this option)| The exact name of the type to use for entity.  |
-| `Spot.Value`	| The raw value of the enum case. used when entity is an enum. each attribute is considered a case of the enum. the value specified is the raw value of the current case. *required for enums. | The exact value of the case.
+| `Spot.Value`	| Specify a default value for a property. (only supported for non-optional properties) The raw value of the enum case. used when entity is an enum. each attribute is considered a case of the enum. the value specified is the raw value of the current case. *required for enums. | The exact value of the case.
 
 ### Relationships Between Entities
 One to One, and One to Many single direction relationships are supported. One-to-many uses a typed array property.
