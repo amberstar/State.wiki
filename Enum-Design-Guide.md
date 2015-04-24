@@ -6,6 +6,6 @@ You can design the following types of enums right in the Xcode data modeler:
 * raw value enums
 * enums with associated values
 
-**Raw values and associated values can be other model objects**, and this can be defined in the modeler using relationships. Let go through how to define each type of enum.
+**Raw values and associated values can be basic types or other model objects with full serialization versioning and migration support!**, and this can be defined in the modeler using relationships.  Let go through how to define each type of enum.
 
 ## Basic Enums:
