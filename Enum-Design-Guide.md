@@ -1,6 +1,3 @@
-Spot has such powerful enum modeling capability that it warrants a guide of it's own.
-
-### What is supported?
 You can design the following types of enums right in the Xcode data modeler:
 * basic enums
 * raw value enums
