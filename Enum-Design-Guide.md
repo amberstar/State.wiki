@@ -26,7 +26,7 @@ type in the value field.
 #### Transformable values
 If a value type you are specifying is a transformable value type:
 
-1. Specifying the type with the `Spot.Type` key in the user info area of the inspector
+1. Specify the type with the `Spot.Type` key in the user info area of the inspector
 
 2. select Transformable in the Attribute Type selection in the inspector
 
