@@ -23,7 +23,7 @@ Notes:
 * Optionals and transforms are not supported for raw value types
 
 ## Associated values for enum cases:
-one or more enum cases can hold an associated type. There are two ways to specify the associated value type of an enum case depending on the type.
+One or more enum cases can hold an associated type. There are two ways to specify the associated value type of an enum case depending on the type.
 
 #### Specifying an associated type for an enum case:
 * Add the key `Spot.Type` to the user info section of the inspector for the attribute and specify a value 
