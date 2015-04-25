@@ -14,7 +14,7 @@ To create an enum in the modeler:
 
 
 ## Associated values for enum cases:
-Enum cases can hold an associated type. To specify the associated value type of an enum case:
+Enum cases can have an associated type. To specify the associated value type of an enum case:
 
 * Add the key `Spot.Type` to the user info section of the inspector for the attribute and specify the 
 type in the value field.
