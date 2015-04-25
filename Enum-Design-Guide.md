@@ -29,14 +29,14 @@ Notes:
 * Optionals and transforms are not supported for raw value types
 
 ## Associated values for enum cases:
-One or more enum cases can hold an associated type. There are two ways to specify the associated value type of an enum case depending on the type.
+One or more enum cases can hold an associated type. To specify the associated value type of an enum case:
 
-#### Specifying an associated type for an enum case:
-* Add the key `Spot.Type` to the user info section of the inspector for the attribute and specify a value 
+* Add the key `Spot.Type` to the user info section of the inspector for the attribute and specify the 
 type in the value field.
 
-#### Specifying an associated type for an enum case when the type is a model entity:
-*  Create a relationship to another model entity to specify the value type as the destination entity type.
+*-or-*
+
+*  Create a relationship to another model entity to specify the destination entity type as the associated value type.
 
 #### Associated transformable values
 If a value type you are specifying is a transformable value type:
