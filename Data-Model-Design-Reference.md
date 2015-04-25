@@ -22,7 +22,7 @@
 One to One, and One to Many single direction relationships are supported. One-to-many uses a typed array property.
 
 ### Enums
-Raw value enums can be modeled in the modeler using the options noted in the key-value reference. Associated types are not supported, or must be implemented the old way, like an animal. (note you can however implement the Decodable, and Encodable protocols to support serialization yourself. While the API is a little verbose, it's still fairly straightforward.
+[see the enum design guide](https://github.com/amberstar/Spot/wiki/Enum-Design-Guide)
 
 ### Transformables:
 Set an attribute type as transformable in the data modeler, and enter a value transformer name. The value transformer name entered must be of a type that implements the [ValueTransform] (https://github.com/amberstar/Spot/blob/master/Spot/Transforms/ValueTransform.swift) protocol. Your model will automatically use the transform type to transform the attribute when encoding and decoding the element.
