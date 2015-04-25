@@ -11,22 +11,7 @@ To create an enum in the modeler:
  
 2. Add attributes to create cases for the enum. The name of the attribute becomes the name of the case.(but will be capitalized)
 
-## Raw value enums:
-Raw value enums are enums that have a type, and each case has a value called the raw value. To create raw value enums in the modeler:
 
-1. Specify an entity as an enum as described in the enum section
-
-2. Add the `Spot.Type` key  to **Entity** in the user-info part of the inspector 
-
-3. Specify a type in the value field of the `Spot.Type`. 
-
-4. Add attributes to create cases for the enum. The name of the attribute becomes the name of the case. 
-
-5. Add the `Spot.Value` key and a value to each **Attribute** in  the user info inspector to specify the raw value of each enum case.
-
-Notes:
-* Raw values enum types can be any type including other model entities
-* Optionals and transforms are not supported for raw value types
 
 ## Associated values for enum cases:
 One or more enum cases can hold an associated type. To specify the associated value type of an enum case:
@@ -47,4 +32,20 @@ If a value type you are specifying is a transformable value type:
 
 3. enter a value transformer name in the inspector. The value transformer name entered must be of a type that implements the ValueTransform protocol. Your model will automatically use the transform type to transform the associated vale when encoding and decoding the enum.
 
+## Raw value enums:
+Raw value enums are enums that have a type, and each case has a value called the raw value. To create raw value enums in the modeler:
 
+1. Specify an entity as an enum as described in the enum section
+
+2. Add the `Spot.Type` key  to **Entity** in the user-info part of the inspector 
+
+3. Specify a type in the value field of the `Spot.Type`. 
+
+4. Add attributes to create cases for the enum. The name of the attribute becomes the name of the case. 
+
+5. Add the `Spot.Value` key and a value to each **Attribute** in  the user info inspector to specify the raw value of each enum case.
+
+Notes:
+* Raw values enum types can be any type including other model entities
+* Optionals and transforms are not supported for raw value types
+* Raw value enums cannot have associated value types in the cases
