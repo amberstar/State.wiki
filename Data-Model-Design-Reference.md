@@ -37,7 +37,7 @@ You can specify a default value in the inspector window, or use `Spot.Value` in 
 Protocols are not yet supported.
 
 ### Versioning:
-You can add a versionHashModifier to each entity in your model design. This value along with the versionHash are imported in to the code generated and used in the migration scheme of spot.
+You can add a versionHashModifier to each entity in your model design. This value along with the versionHash are imported in to the code generated and used in the migration scheme of spot. For more information see https://github.com/amberstar/Spot#versioning-and-migration
 
 ### Data Modeler Notes:
 
