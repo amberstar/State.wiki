@@ -33,9 +33,12 @@ type in the value field.
 *  Create a relationship to another model entity to specify the value type as the destination entity type.
 
 #### Associated transformable values
-If a value type you are specifying is a transformable value type, 
+If a value type you are specifying is a transformable value type:
+
 1. Specifying the type with the `Spot.Type` key in the user info area of the inspector
+
 2. select Transformable in the Attribute Type selection in the inspector
+
 3. enter a value transformer name in the inspector. The value transformer name entered must be of a type that implements the ValueTransform protocol. Your model will automatically use the transform type to transform the associated vale when encoding and decoding the enum.
 
 
