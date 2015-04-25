@@ -23,7 +23,7 @@ type in the value field.
 
 *  Create a relationship to another model entity to specify the destination entity type as the associated value type.
 
-#### Associated transformable values
+#### Transformable values
 If a value type you are specifying is a transformable value type:
 
 1. Specifying the type with the `Spot.Type` key in the user info area of the inspector
