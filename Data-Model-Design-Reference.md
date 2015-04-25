@@ -15,25 +15,28 @@
 | Key                              | Description                | Values            |
 | -------------------------------- | -------------------------- | :----------------:|
 | `Spot.Immutable`    | Specify an attribute is immutable (code will use `let` instead of `var` for the property) | `YES`, `NO` |
-| `Spot.Type`       | The type of the attribute. Useful for directly specifying the type of the attribute. For example, `[String : Int]` would specify to use a Dictionary of String, Ints for this property. (select "undefined" in the inspector window when using this option)| The exact name of the type to use for entity.  |
-| `Spot.Value`	| Specify a default value for a property. (only supported for non-optional properties) The raw value of the enum case. used when entity is an enum. each attribute is considered a case of the enum. the value specified is the raw value of the current case. *required for enums. | The exact value of the case.
+| `Spot.Type`       | Specify a type for the attribute. For example, `[String : Int]` would specify to use a Dictionary of String, Ints for this property || Specifies the associated value type for enum cases.| The exact name of the type to use.  |
+| `Spot.Value`	| Specify a default value for a property. (only supported for non-optional properties) || The raw value of an enum case. | The exact value.
 
-### Relationships Between Entities
-One to One, and One to Many single direction relationships are supported. One-to-many uses a typed array property.
+### Compose models with relationships Between model items
+Model one-to-one, and one-to-many single direction relationships to compose models and enums together.
 
 ### Enums
 [see the enum design guide](https://github.com/amberstar/Spot/wiki/Enum-Design-Guide)
 
 ### Transformables:
-Set an attribute type as transformable in the data modeler, and enter a value transformer name. The value transformer name entered must be of a type that implements the [ValueTransform] (https://github.com/amberstar/Spot/blob/master/Spot/Transforms/ValueTransform.swift) protocol. Your model will automatically use the transform type to transform the attribute when encoding and decoding the element.
+Set the attribute type as transformable in the data modeler attribute type selector in the inspector window and enter a value transformer name in the name field. The value transformer name entered must be of a type that implements the [ValueTransform] (https://github.com/amberstar/Spot/blob/master/Spot/Transforms/ValueTransform.swift) protocol. Your model will automatically use the transform type to transform the attribute when encoding and decoding the element.
 
 ### Optionals:
-Select the optional check box for an attribute in the data modeler inspector window and the attribute will be implemented as an optional.
+Select the optional check box for an attribute in the data modeler inspector window and the property will be implemented as an optional type.
 
 ### Default Values:
-You can specify a default value in the inspector window, or use `Spot.Value` in the user-info section to give a property a default value.This is only supported for non-optional types. See rdar//:20674653
+You can specify a default value in the inspector window, or use `Spot.Value` in the user info section to give a property a default value. **Note:** because of swift 1.2 bugs, default values are not fully supported. Current limitations are:
+1. Not supported for optional types
+2. Some type inference problems can occur but will be caught at compile time if so.
+
 ### Protocols:
-Protocols are not generated, but you can model an Abstract Entity type that represents a protocol, and set it as the parent of any Entity you wish. This will declare the Abstract entity name as a protocol in the struct declaration.
+Protocols are not yet supported.
 
 ### Versioning:
 You can add a versionHashModifier to each entity in your model design. This value along with the versionHash are imported in to the code generated and used in the migration scheme of spot.
