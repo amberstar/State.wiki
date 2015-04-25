@@ -16,30 +16,30 @@
 | `Spot.Type`       | Specify a type for the attribute. For example, `[String : Int]` would specify to use a Dictionary of String, Ints for this property **-or-** Specifies the associated value type for enum cases.| The exact type  |
 | `Spot.Value`	| Specify a default value for a property. (only supported for non-optional properties) **-or-** The raw value of an enum case. | The exact value
 
-### Compose models with relationships between model items
+## Compose models with relationships between model items
 Model one-to-one, and one-to-many single direction relationships to compose models and enums together.
 
-### Enums
+## Enums
 See the [Enum Design Guide](https://github.com/amberstar/Spot/wiki/Enum-Design-Guide)
 
-### Transformables:
+## Transformables:
 Set the attribute type as transformable in the data modeler attribute type selector in the inspector window and enter a value transformer name in the name field. The value transformer name entered must be of a type that implements the [ValueTransform] (https://github.com/amberstar/Spot/blob/master/Spot/Transforms/ValueTransform.swift) protocol. Your model will automatically use the transform type to transform the attribute when encoding and decoding the element.
 
-### Optionals:
+## Optionals:
 Select the optional check box for an attribute in the data modeler inspector window and the property will be implemented as an optional type.
 
-### Default Values:
+## Default Values:
 You can specify a default value in the inspector window, or use `Spot.Value` in the user info section to give a property a default value. **Note:** because of swift 1.2 bugs, default values are not fully supported. Current limitations are:
 1. Not supported for optional types
 2. Some type inference problems can occur but will be caught at compile time if so.
 
-### Protocols:
+## Protocols:
 Protocols are not yet supported.
 
-### Versioning:
-You can add a versionHashModifier to each entity in your model design. This value along with the versionHash are imported in to the code generated and used in the migration scheme of spot. For more information see https://github.com/amberstar/Spot#versioning-and-migration
+## Versioning:
+You can add a versionHashModifier to each entity in your model design. This value along with the versionHash are imported in to the code generated and used in the migration scheme of spot. For more information see [Versioning and Migration](https://github.com/amberstar/Spot#versioning-and-migration)
 
-### Data Modeler Notes:
+## Data Modeler Notes:
 
 - You must enter a class name for entities or no code will be generated 
 - Int16, Int32 or Int64 are all implemented as Int.
