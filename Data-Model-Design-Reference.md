@@ -1,7 +1,7 @@
 
 
 
-### Entity Key-Value Reference
+## Entity Key-Value Reference
 **Note:** You enter the keys and values below into the user-info section of the data modeler inspector window when you want to use the options.
 
 | Key                              | Description                | Values            |
@@ -9,14 +9,14 @@
 | `Spot.Enum` | Specify entity is an enum. All attributes are considered cases of the enum. Specify raw value type with `Spot.Type` . *required for enums. | `YES`, `NO` |
 | `Spot.Type`       | Raw value type for  enum. *required for enums.| The exact name of the type to use as the raw value type for the enum entity.  |
 
-### Attribute Key-Value Reference
+## Attribute Key-Value Reference
 **Note:** You enter the keys and values below into the user-info section of the data modeler inspector window when you want to use the options.
 
 | Key                              | Description                | Values            |
 | -------------------------------- | -------------------------- | :----------------:|
 | `Spot.Immutable`    | Specify an attribute is immutable (code will use `let` instead of `var` for the property) | `YES`, `NO` |
-| `Spot.Type`       | Specify a type for the attribute. For example, `[String : Int]` would specify to use a Dictionary of String, Ints for this property || Specifies the associated value type for enum cases.| The exact name of the type to use.  |
-| `Spot.Value`	| Specify a default value for a property. (only supported for non-optional properties) || The raw value of an enum case. | The exact value.
+| `Spot.Type`       | Specify a type for the attribute. For example, `[String : Int]` would specify to use a Dictionary of String, Ints for this property **-or-** Specifies the associated value type for enum cases.| The exact name of the type to use.  |
+| `Spot.Value`	| Specify a default value for a property. (only supported for non-optional properties) **-or-** The raw value of an enum case. | The exact value.
 
 ### Compose models with relationships Between model items
 Model one-to-one, and one-to-many single direction relationships to compose models and enums together.
