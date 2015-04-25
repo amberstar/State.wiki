@@ -4,7 +4,7 @@ You can design the following types of enums in the Xcode data modeler:
 * enums with cases that have associated values
 
 
-## enums:
+## Enums:
 To create an enum in the modeler:
 1. Add the key `Spot.Enum` and the value `YES` to an entity in the user info area of the inspector to specify an entity as an enum.
  
