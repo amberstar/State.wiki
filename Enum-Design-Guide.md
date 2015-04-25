@@ -5,7 +5,7 @@ You can design the following types of enums in the Xcode data modeler:
 
 
 ## Basic enums:
-Basic enums are non-raw value enums with cases. Add the key `Spot.Enum` and the value `YES` to an entity in the user info area of the inspector to specify an entity as an enum. Add attribute to create cases for the enum. The name of the attribute becomes the name of the case.
+Basic enums are non-raw value enums with cases. Add the key `Spot.Enum` and the value `YES` to an entity in the user info area of the inspector to specify an entity as an enum. Add attributes to create cases for the enum. The name of the attribute becomes the name of the case.(but will be capitalized)
 
 ## Raw value enums:
 Raw value enums are just like basic enums except the enum has a type, and each case has a value. To specify the enum as a raw value enum first start by specifying the entity as an enum as mentioned in the basic enum section. Then add the key `Spot.Type` to the user-info part of the inspector and specify a type in the value field. Now that the enum has a type, it is a raw-value enum. Add attributes to create cases for the enum. The name of the attribute becomes the name of the case. Add `Spot.Value` key and a value to the user info inspector to each attribute to specify the raw value of each case.
