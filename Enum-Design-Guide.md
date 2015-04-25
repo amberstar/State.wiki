@@ -6,16 +6,21 @@ You can design the following types of enums in the Xcode data modeler:
 
 ## enums:
 To create an enum in the modeler:
-1. Add the key `Spot.Enum` and the value `YES` to an entity in the user info area of the inspector to specify an entity as an enum. 
+1. Add the key `Spot.Enum` and the value `YES` to an entity in the user info area of the inspector to specify an entity as an enum.
+ 
 2. Add attributes to create cases for the enum. The name of the attribute becomes the name of the case.(but will be capitalized)
 
 ## Raw value enums:
 Raw value enums are enums that have a type, and each case has a value called the raw value. To create raw value enums in the modeler:
 
 1. Specify an entity as an enum as described in the enum section
+
 2. Add the `Spot.Type` key  to **Entity** in the user-info part of the inspector 
+
 3. Specify a type in the value field of the `Spot.Type`. 
+
 4. Add attributes to create cases for the enum. The name of the attribute becomes the name of the case. 
+
 5. Add the `Spot.Value` key and a value to each **Attribute** in  the user info inspector to specify the raw value of each enum case.
 
 Notes:
