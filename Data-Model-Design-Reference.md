@@ -15,6 +15,7 @@
 | `Spot.Immutable`    | Specify an attribute is immutable (code will use `let` instead of `var` for the property) | `YES`, `NO` |
 | `Spot.Type`       | Specify a type for the attribute. For example, `[String : Int]` would specify to use a Dictionary of String, Ints for this property **-or-** Specifies the associated value type for enum cases.| The exact type  |
 | `Spot.Value`	| Specify a default value for a property. (only supported for non-optional properties) **-or-** The raw value of an enum case. | The exact value
+| `Spot.Import`	| Import a module in source for attribute type  | The exact module name 
 
 ## Compose models with relationships between model items
 Model one-to-one, and one-to-many single direction relationships to compose models and enums together.
