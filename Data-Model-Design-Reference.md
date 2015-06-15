@@ -24,7 +24,7 @@ Model one-to-one, and one-to-many single direction relationships to compose mode
 See the [Enum Design Guide](https://github.com/STLabs/State/wiki/Enum-Design-Guide)
 
 ## Transformables:
-Set the attribute type as transformable in the data modeler attribute type selector in the inspector window and enter a value transformer name in the name field. The value transformer name entered must be of a type that implements the [ValueTransform] (https://github.com/amberstar/State/blob/master/State/Transforms/ValueTransform.swift) protocol. Your model will automatically use the transform type to transform the attribute when encoding and decoding the element.
+Set the attribute type as transformable in the data modeler attribute type selector in the inspector window and enter a value transformer name in the name field. The value transformer name entered must be of a type that implements the [ValueTransform] (https://github.com/amberstar/State/blob/master/State/Transforms/ValueTransform.swift) protocol. Your model will automatically use the transform type to transform the attribute when encoding and decoding the element. Add a State.Type to indicate the non-transformed type. For example: for an URLTransform, enter State.Type and NSURL to indicate the type.
 
 ## Optionals:
 Select the optional check box for an attribute in the data modeler inspector window and the property will be implemented as an optional type.
