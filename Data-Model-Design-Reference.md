@@ -16,6 +16,8 @@
 | `State.Type`       | Specify a type for the attribute. For example, `[String : Int]` would specify to use a Dictionary of String, Ints for this property **-or-** Specifies the associated value type for enum cases.| The exact type  |
 | `State.Value`	| Specify a default value for a property. (only supported for non-optional properties) **-or-** The raw value of an enum case. | The exact value
 | `State.Import`	| Import a module in source for attribute type  | The exact module name 
+| `State.ModelCollectionType`       | Type of collection to use for one to many relationships to other models for entity.|Dictionary, Array  |
+
 
 ## Compose models with relationships between model items
 Model one-to-one, and one-to-many single direction relationships to compose models and enums together.
